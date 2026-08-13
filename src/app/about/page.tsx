@@ -22,13 +22,10 @@ export default function AboutPage() {
           <AnimateOnScroll>
             <div className="space-y-6 text-text-secondary leading-relaxed">
               <p>
-                Debu Malam Project berawal dari kecintaan kami terhadap dunia otomotif dan seni pengecatan. Kami berdedikasi untuk memberikan hasil custom paint terbaik bagi kendaraan kesayangan Anda.
+                Debu Malam Project lahir dari passion kami dalam dunia otomotif dan seni pengecatan. Kami hadir untuk membantu kendaraan Anda tampil lebih personal, lebih berkarakter, dan lebih berbeda.
               </p>
               <p>
-                Dengan pengalaman bertahun-tahun, kami telah menangani berbagai jenis kendaraan mulai dari motor, mobil, hingga truck. Setiap proyek yang kami kerjakan adalah sebuah karya seni yang membutuhkan ketelitian, kesabaran, dan bahan berkualitas.
-              </p>
-              <p>
-                Kami percaya bahwa warna dan detail dapat mengubah karakter sebuah kendaraan. Oleh karena itu, kami berkomitmen untuk terus berinovasi dan mengikuti perkembangan teknologi di bidang pengecatan otomotif demi memberikan hasil yang memuaskan dan tahan lama.
+                Dengan pendekatan yang detail dan bahan berkualitas, kami mengerjakan setiap proyek dengan ketelitian agar hasilnya tidak hanya indah, tetapi juga tahan lama dan siap dipakai setiap hari.
               </p>
             </div>
           </AnimateOnScroll>
@@ -41,7 +38,7 @@ export default function AboutPage() {
             <div className="bg-surface rounded-xl p-8 border border-border h-full">
               <h3 className="text-2xl font-bold mb-4 text-white">Visi</h3>
               <p className="text-text-secondary leading-relaxed">
-                Menjadi bengkel custom paint terdepan yang menghadirkan karya seni berkualitas tinggi di setiap kendaraan.
+                Menjadi pilihan utama bagi kendaraan yang ingin tampil lebih unik, lebih premium, dan lebih berkarakter.
               </p>
             </div>
           </AnimateOnScroll>
@@ -49,10 +46,10 @@ export default function AboutPage() {
             <div className="bg-surface rounded-xl p-8 border border-border h-full">
               <h3 className="text-2xl font-bold mb-4 text-white">Misi</h3>
               <ul className="list-disc list-inside space-y-3 text-text-secondary">
-                <li>Memberikan pelayanan dan hasil pengecatan yang memuaskan pelanggan.</li>
-                <li>Menggunakan bahan berkualitas tinggi untuk hasil yang tahan lama.</li>
-                <li>Terus berinovasi dalam teknik pengecatan dan desain.</li>
-                <li>Membangun hubungan jangka panjang yang baik dengan setiap pelanggan.</li>
+                <li>Menyediakan hasil custom paint yang rapi, aman, dan memuaskan.</li>
+                <li>Menggunakan bahan berkualitas agar hasil tetap tahan lama.</li>
+                <li>Terus berkembang dalam teknik, desain, dan inovasi pengecatan.</li>
+                <li>Membangun kepercayaan jangka panjang dengan setiap pelanggan.</li>
               </ul>
             </div>
           </AnimateOnScroll>

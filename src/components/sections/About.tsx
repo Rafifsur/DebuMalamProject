@@ -16,7 +16,7 @@ export default function About() {
 
             <AnimateOnScroll animation="slide-up" delay={100}>
               <p className="mb-8 mt-6 max-w-xl text-base text-slate-300 md:text-lg">
-                Debu Malam Project adalah bengkel spesialis custom paint untuk motor, mobil, dan truck. Kami menggabungkan keahlian tangan, estetika desain, serta standar finishing premium untuk hasil yang konsisten dan memuaskan.
+                Debu Malam Project adalah tempat bagi kendaraan yang ingin tampil beda. Kami fokus pada custom paint dan finishing premium untuk motor, mobil, dan truck dengan hasil yang rapi, tajam, dan tahan lama.
               </p>
               <Button variant="outline" href="/about">
                 Lebih Lanjut
